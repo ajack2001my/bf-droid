@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BF Droid</string>
+    <string name="copyright">BF Droid - (c) Copyright Adrian Chiang, 2026. All Rights Reserved.</string>
+    <string name="based_on">Based on bf.pas from https://github.com/ajack2001my/brainfuck and Urban Mueller\'s original Brainfuck documentation.</string>
+    <string name="load">Load</string>
+    <string name="save">Save</string>
+    <string name="run">Run</string>
+    <string name="clear">Clear</string>
+    <string name="untitled">Untitled</string>
+    <string name="source_hint">Load a .bf file or type Brainfuck code here</string>
+    <string name="keyboard">Keyboard</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="quit">Quit</string>
+    <string name="input_hint">Type input, press Enter to send</string>
+    <string name="debug_mode">Debug mode (# command)</string>
+    <string name="empty_source">Nothing to run. Load or type a program first.</string>
+    <string name="load_failed">Could not open file: %1$s</string>
+    <string name="save_done">Saved: %1$s</string>
+    <string name="save_failed">Could not save file: %1$s</string>
+</resources>
